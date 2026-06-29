@@ -4,15 +4,15 @@ import axios from 'axios'
 const API_URL = 'http://localhost:3000/api'
 
 function PizzaDetalle({ id, onVolver }) {
-  const [pizza, setPizza] = useState(null)
+  const [pizzas, setPizza] = useState(null)
   const [cargando, setCargando] = useState(true)
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    const fetchPizza = async () => {
+    const fetchPizzas = async () => {
       try {
-        const { data } = await axios.get(`${API_URL}/pizza/${id}`)
-        setPizza(data)
+        const { data } = await axios.get(`${API_URL}/pizzas/${id}`)
+        setPizzas(data)
       } catch (err) {
         console.error(err)
         setError('No se pudo obtener la pizza')
@@ -20,7 +20,7 @@ function PizzaDetalle({ id, onVolver }) {
         setCargando(false)
       }
     }
-    fetchPizza()
+    fetchPizzas()
   }, [id])
 
   if (cargando)

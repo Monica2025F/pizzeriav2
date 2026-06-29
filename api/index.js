@@ -4,7 +4,7 @@ import express from 'express';
 import cors from 'cors';
 import sequelize from './models/index.js';
 
-import pizzasRoutes from './routes/pizza.js';
+import pizzas from './routes/pizzas.js';
 //import bebidasRoutes from './routes/bebidas.js';
 
 dotenv.config();
@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
-app.use('/api/pizzas', pizzasRoutes);
+app.use('/api/pizzas', pizzas);
 //app.use('/api/bebidas', bebidasRoutes);
 
 sequelize

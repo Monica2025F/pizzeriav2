@@ -32,4 +32,4 @@ const Pizza = sequelize.define(
   }
 );
 
-export default Pizza;
+export default pizza;

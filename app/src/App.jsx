@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Lista from './components/Lista'
 import PizzaDetalle from './components/PizzaDetalle'
+
 const API_URL = "http://localhost:3000";
 
 function App() {

@@ -9,4 +9,6 @@ router.get('/', getAll);
 // GET /api/pizzas/:id
 router.get('/:id', getById);
 
-export default router;
+module.exports=router;
+
+//htpp://localhost:3000/api/pizzas
